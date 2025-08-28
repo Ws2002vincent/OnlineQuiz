@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduQuiz Guest Page</title>
+    <style>
+        header {
+            background-color: black;
+            margin: -10px -10px 0 -10px;
+        }
+
+        #logo {
+            display: inline-block;
+            padding: 20px;
+        }
+
+        #logopic {
+            width: 200px;
+        }
+
+        #signdiv {
+            display: inline-block;
+            margin: -50px 0 0 20px;
+            vertical-align: middle;
+        }
+
+        #signup {
+            border-radius: 30px;
+            background-color: grey;
+            font-size: 25px;
+            border-style: solid;
+            border-color: gray;
+            border-width: 4px;
+            font-family: IDejaVu Sans Mono, monospace;
+            font-weight: 900;
+        }
+
+        #signup:hover {
+            background-color: moccasin;
+        }
+
+        #logdiv {
+            display: inline-block;
+            vertical-align: middle;
+            margin-top: -50px;
+        }
+
+        #login {
+            font-size: 25px;
+            color: white;
+            text-decoration: none;
+            font-family: DejaVu Sans Mono, monospace;
+            font-weight: 900;
+        }
+
+        #login:hover {
+            color: blue;
+        }
+
+        #buttoncontainer {
+            display: inline-block;
+            margin-left: 900px;
+        }
+
+        #sec1 {
+            background-image: url('web1.jpg');
+            background-repeat: no-repeat;
+            height: 82vh;
+            margin:0 -10px 0 -8px;
+        }
+
+        #cont1 {
+            padding: 60px 0 0 490px;
+        }
+
+        #p1 {
+            font-size: 30px;
+            font-weight: 550;
+            margin: -20px 0 0 -350px;
+            color: lightgreen;
+        }
+
+        #btn1 {
+            height: 50px;
+            width: 500px;
+            border-radius: 50px;
+            font-size: 20px;
+            margin: 150px 0 0 30px;
+            background-color: #A28DF3;
+            font-weight: bold;
+            color: white;
+            font-family: Comic Sans MS, Comic Sans, cursive;
+        }
+
+        #p2 {
+            font-family: Comic Sans MS, Comic Sans, cursive	;
+            font-weight: bold;
+            color: white;
+            font-size: 20px;
+            margin: 10px 0 0 95px;
+        }
+
+        #sec2pic1 {
+            margin: 20px 0 0 50px;
+            float: left;
+        }
+
+        #des1 {
+            float: right;
+            margin: -180px 500px 0 300px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        #sec3div1 {
+            margin: 400px;
+        }
+
+        #des2 {
+            font-size: 30px;
+            font-weight: bold;
+            float: left;
+            margin: 20px -100px 0 -50px;
+        }
+
+        #sec3pic1 {
+            float: right;
+            margin: -20px -380px;
+        }
+        
+        #sec4div1 {
+            margin: 700px;
+        }
+
+        #sec4pic1 {
+            margin: 0 0 0 -700px;
+            float: left;
+        }
+
+        #des3 {
+            float: right;
+            font-size: 30px;
+            font-weight: bold;
+            margin: 40px -350px 0 -430px;
+        }
+
+        #sec5 {
+            margin: 1100px 0 0 0;
+        }
+
+        #sec5div1 {
+            text-align: center;
+        }
+
+        #phonediv {
+            justify-content: space-evenly;
+            display: flex;
+        }
+
+        #phone1 {
+            float: left;
+        }
+
+        #phone2 {
+            float: right;
+        }
+
+        #phone1 {
+            float: right;
+        }
+
+        #func1 {
+            float: left;
+            margin-left: 250px;
+        }
+
+        #func2 {
+            float: right;
+            margin-right: 725px;
+        }
+
+        #func3 {
+            float: right;
+            margin-right: -525px;
+        }
+
+        #footer {
+            background-color: black;
+            margin: 100px -10px;
+            clear: both;
+        }
+
+        #footerpic {
+            width: 200px;
+            margin: 50px 0 0 660px;
+        }
+
+        #btndiv {
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 50px;
+        }
+
+        #footbtn1 {
+            font-size: 25px;
+            color: white;
+            text-decoration: none;
+        }
+
+        #footbtn1:hover {
+            color: blue;
+        }
+
+        #footbtn2 {
+            font-size: 25px;
+            color: white;
+            text-decoration: none;
+        }
+
+        #footbtn2:hover {
+            color: blue;
+        }
+
+        #footbtn3 {
+            font-size: 25px;
+            color: white;
+            text-decoration: none;
+        }
+
+        #footbtn3:hover {
+            color: blue;
+        }
+
+        #copy1 {
+            color: white;
+            margin: 80px 0 0 50px;
+            display: inline-block;
+        }
+
+        #copy2 {
+            display: inline-block;
+            color: white;
+            margin: 0 0 0 600px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div id="headerdiv">
+            <div id="logo">
+                <img id="logopic" src="cold, smooth & tasty..png" alt="logo.jpg">
+            </div>    
+            
+            <div id="buttoncontainer"></div>
+                <div id="logdiv">
+                    <a id="login" href="login.php">Login</a>
+                </div>
+
+                <div id="signdiv">
+                    <button id="signup" onclick="document.location='signup.php'">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="sec1">
+        <div id="cont1">
+            <div>
+                <h1 style="color: white; font-family: 'Courier New', Courier, monospace; font-size: 60px;">WHAT IS <span style="color: black; font-weight: bold; text-decoration: underline;">EduQuiz</span>?</h1>
+                <p id="p1">EduQuiz is a platform for all elementary school's student to perform their Mathematics' Quiz online.</p>
+            </div>
+            <div>
+                <button id="btn1">EduQuiz: Now for all years students!!</button><br>
+                <div>
+                    <p id="p2">Over 5000 students on this platform!!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="sec2">
+        <div id="sec2div1">
+            <div id="sec2pic1">
+                <img src="2201570.png" alt=".png" width="250px">
+            </div>
+            <div id="des1">
+                EduQuiz have provided online quiz for over 10,000 students in total, provided an excellent platform for over 100 educational institution and 1000 educator in total.
+            </div>   
+        </div>
+    </section>
+
+    <section>
+        <div id="sec3div1">
+            <div id="des2">
+                Embark on a worldwide journey of mathematical excellence with EduQuiz. Our online platform is dedicated to elementary school students globally, offering a diverse range of quizzes that transcend borders. Join a community of young minds passionate about mastering math from every corner of the globe.
+            </div>
+            <div id="sec3pic1">
+                <img src="344403.png" alt=".png" width="250px">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div id="sec4div1">
+            <div id="sec4pic1">
+                <img src="2620620.png" alt=".png" width="300px">
+            </div>
+
+            <div id="des3">
+                Break down barriers in math education with EduQuiz. Our platform prioritizes accessibility, offering features that cater to different learning needs. From adaptive quizzes to user-friendly interfaces, EduQuiz ensures that every elementary school student has an equal opportunity to succeed in mathematics.
+            </div>
+        </div>
+    </section>
+
+    <section id="sec5">
+        <div id="sec5div1">
+            <h1 style="font-size: 40px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Transform your devices into a quiz powerhouse!</h1>
+            <p style="font-size: 20px;">Create or join captivating quizzes with ease, revise your syllabus in just a fingertips!</p>
+        </div>
+
+        <div id="phonediv">
+            <div id="phone1">
+                <img src="phonelogo.png" alt=".png">
+            </div>
+            <div id="phone2">
+                <img src="phonelogo.png" alt=".png">
+            </div>
+            <div id="phone3">
+                <img src="phonelogo.png" alt=".png">
+            </div>
+        </div>
+
+        <div id="funcdiv">
+            <div id="func1">
+                <h2>Create</h2>
+            </div>
+            <div id="func2">
+                <h2>Join</h2>
+            </div>
+            <div id="func3">
+                <h2>Review</h2>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <div>
+            <img id="footerpic" src="cold, smooth & tasty..png" alt=".png">
+        </div>
+
+        <div id="btndiv">
+            <div>
+                <a id="footbtn1" href="aboutus.html">About Us</a>
+            </div>
+            <div>
+                <a id="footbtn2" href="contactus.html">Contact Us</a>
+            </div>
+            <div>
+                <a id="footbtn3" href="FAQs.html">FAQs</a>
+            </div>
+        </div>
+
+        <div id="copyright">
+            <div id="copy1">
+                <p>EduQuiz is trademark and licensed to EduQuiz Assignment Group. Copyright © 2024 <br>WDT Group. All rights reserved</p>
+            </div>
+            
+            <div id="copy2">
+                <p>Privacy| Terms & Conditions</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
